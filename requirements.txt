@@ -1,0 +1,14 @@
+# Runtime dependencies.
+# Developed on Python 3.9. Recent selenium/cairosvg releases require Python 3.10+;
+# on 3.9 pip will resolve the newest compatible versions automatically.
+PySimpleGUI
+selenium
+cairosvg
+lxml
+svgpathtools
+cairocffi
+
+# Build-only, for creating the standalone EXE (see Info_createEXE.txt).
+pyinstaller
+
+# Runtime also needs Firefox and geckodriver on PATH (not installable via pip).
